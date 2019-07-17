@@ -8,3 +8,7 @@
 **ALTGAS**
 
 - [Инновационные смыслы «Матрицы»](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-ALTGAS/)
+
+**Бизнес модель**
+
+- [«**Тизер**»](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Teaser-Campaign/)
