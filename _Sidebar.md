@@ -5,8 +5,7 @@
 - [«Пилот» сериала-**структура**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Structure/)
 - [«Пилот» сериала-**beat-sheet** (Эпизод 1)](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Beat-Sheet/)
 - [«Пилот» сериала-**beat-sheet** (Эпизод 2)](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Beat-Sheet-part2/)
-- [Система препятствий для героев](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Hurdles-for-
-Main-Characters/)
+- [Система препятствий для героев](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Hurdles-for-Main-Characters/)
 
 **ALTGAS**
 
