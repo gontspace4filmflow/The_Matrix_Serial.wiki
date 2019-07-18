@@ -3,8 +3,8 @@
 - [Система героев и персонажей](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Main-Characters/)
 - [«Пилот» сериала](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot/)
 - [«Пилот» сериала-**структура**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Structure/)
-- [Система препятствий для героев](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Hurdles-for-Main-Characters/)
-- [Система конфликтов для героев](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Conflicts-of-Main-Characters/)
+- [Система **препятствий** для героев](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Hurdles-for-Main-Characters/)
+- [Система **конфликтов** для героев](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Conflicts-of-Main-Characters/)
 
 **«Пилот» сериала - beat-sheet**
 
