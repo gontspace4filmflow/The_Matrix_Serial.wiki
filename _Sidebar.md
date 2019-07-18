@@ -17,6 +17,11 @@
 **«Пилот» сериала - сценарий**
 
 - [Сценарий - **Эпизод 1**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Screenplay-part1/)
+- [Сценарий - **Эпизод 2**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Screenplay-part2/)
+- [Сценарий - **Эпизод 3**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Screenplay-part3/)
+- [Сценарий - **Эпизод 4**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Screenplay-part4/)
+- [Сценарий - **Эпизод 5**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Screenplay-part5/)
+- [Сценарий - **Эпизод 6**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Screenplay-part6/)
 
 **ALTGAS**
 
