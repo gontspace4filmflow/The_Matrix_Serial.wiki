@@ -16,6 +16,8 @@
 
 **«Пилот» сериала - сценарий**
 
+- [Сценарий - **Эпизод 1**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Screenplay-part1/)
+
 **ALTGAS**
 
 - [Инновационные смыслы «Матрицы»](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-ALTGAS/)
