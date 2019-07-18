@@ -9,6 +9,10 @@
 
 - [Beat-sheet - **Эпизод 1**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Beat-Sheet/)
 - [Beat-sheet - **Эпизод 2**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Beat-Sheet-part2/)
+- [Beat-sheet - **Эпизод 3**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Beat-Sheet-part3/)
+- [Beat-sheet - **Эпизод 4**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Beat-Sheet-part4/)
+- [Beat-sheet - **Эпизод 5**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Beat-Sheet-part5/)
+- [Beat-sheet - **Эпизод 6**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Beat-Sheet-part6/)
 
 **«Пилот» сериала - сценарий**
 
