@@ -36,3 +36,7 @@
 
 - [«**Тизер**»](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Teaser-Campaign/)
 - [Web-ресурсы](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Web-Campaign/)
+
+**Спецэффект Невидимок**
+
+- [Механика эффекта](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Special-Effect-Invisible-Man/)
