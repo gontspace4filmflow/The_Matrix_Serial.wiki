@@ -98,3 +98,5 @@
 2.	**Сцены** (для Beat27)
 
 ***
+
+[**ДАЛЕЕ >>**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Beat-Sheet-part6)
