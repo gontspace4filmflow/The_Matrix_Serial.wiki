@@ -207,3 +207,5 @@ _**~1 мин – З.К. диалог в салоне самолета A380**_.
 **Сцена-1** (Beat6-**СЦ1**) -
 
 ***
+
+[**ДАЛЕЕ >>**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Beat-Sheet-part2)
