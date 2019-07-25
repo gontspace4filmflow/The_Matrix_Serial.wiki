@@ -143,3 +143,5 @@ _**При этом, столкновение Медвежонка и Зоран�
 2.	**Сцены** (для Beat12)
 
 ***
+
+[**ДАЛЕЕ >>**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Beat-Sheet-part3)
