@@ -1,5 +1,6 @@
 **Структура сериала**
 - [Что такое МАТРИЦА?](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/What-is-MATRIX/)
+- [Худож. смыслы](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Art-Concept/)
 - [Система героев и персонажей](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Main-Characters/)
 - [«Пилот» сериала](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot/)
 - [«Пилот» сериала-**структура**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Structure/)
