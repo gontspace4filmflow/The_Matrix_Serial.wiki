@@ -2,7 +2,7 @@
 
 Описание истории и концепции Матрицы
 
-См. также - [Инновационные смыслы «Интерактивной Матрицы»](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-ALTGAS/)
+См. также - [**Инновационные смыслы «Интерактивной Матрицы»**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-ALTGAS/)
 
 # История Матрицы
 
