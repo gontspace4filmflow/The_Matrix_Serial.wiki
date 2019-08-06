@@ -28,7 +28,7 @@
 
 **«Пилот» сериала - production**
 
-- [Сценарий - **Эпизод 1**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Production-part1/)
+- [Production - **Эпизод 1**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Pilot-Production-part1/)
 
 **Постеры сериала**
 - [Постеры](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Posters-Campaign/)
