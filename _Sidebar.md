@@ -38,6 +38,8 @@
 
 - [Инновационные смыслы «Матрицы»](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-ALTGAS/)
 - [Референсы «Матрицы»](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-References/)
+- [Подключение к «Матрице»](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/Connection-to-The-MATRIX/)
+
 
 **Бизнес модель**
 
