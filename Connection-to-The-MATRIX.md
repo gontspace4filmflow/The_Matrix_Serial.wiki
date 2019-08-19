@@ -2,4 +2,4 @@
 
 ## Подключение к энергетическому контейнеру Матрицы
 
-[**AKKA**](https://github.com/Altgas-io/wiki/wiki/AKKA)
+[**AKKA**](https://github.com/Altgas-io/wiki/wiki/AKKA) - **реализация контейнера для подключения к технологическому механизму Матрицы**.
