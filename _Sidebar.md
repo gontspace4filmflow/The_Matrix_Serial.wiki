@@ -41,6 +41,8 @@
 - [Референсы «Матрицы»](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-References/)
 - [Подключение к «Матрице»](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/Connection-to-The-MATRIX/)
 
+**Подключение историй**
+- [**Подключение новых историй**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/STORYFLOW-Connection-to-The-MATRIX/)
 
 **Бизнес модель**
 
