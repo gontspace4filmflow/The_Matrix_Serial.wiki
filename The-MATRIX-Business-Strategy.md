@@ -10,3 +10,12 @@
 
 
 ***
+
+## Построение контекстных FLOW (CONTEXT FLOW) для стратегии монетизации
+
+### Мотивация
+**Контекстные FLOW (CONTEXT FLOW) должны прийти на смену концепции контекстной рекламы**.
+
+Концепция **CONTEXT FLOW** – более “многомерный” подход, чем обычная контекстная реклама.
+
+[**ALTGAS ContextFLOW**](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ContextFlow)
