@@ -48,7 +48,10 @@
 
 - [«**Тизер**»](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Teaser-Campaign/)
 - [Web-ресурсы](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Web-Campaign/)
-- [«**Бизнес-стратегия**»](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Business-Strategy/)
+- [**Бизнес-стратегия**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Business-Strategy/)
+
+**Формат**
+- [Иммерсивность](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-Interactive-Film-Format/)
 
 **Спецэффект Невидимок**
 
