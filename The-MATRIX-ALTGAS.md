@@ -50,6 +50,6 @@
 
 \- По личным параметрам желаемой предопределенности сюжета зрителя.
 
-### Парадоксы Матрицы
+## Парадоксы Матрицы
 
 [**Парадоксальные смыслы Матрицы**](https://github.com/gontspace4filmflow/The_Matrix_Serial/wiki/The-MATRIX-ALTGAS-Paradox/)
